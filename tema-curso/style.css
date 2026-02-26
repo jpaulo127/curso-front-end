@@ -1,0 +1,99 @@
+/*
+Theme Name: Tema Curso Front-end
+Theme URI: https://exemplo.com/tema-curso-front-end
+Author: Seu Nome
+Author URI: https://exemplo.com
+Description: Tema WordPress leve com suporte nativo ao WooCommerce e Elementor.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 7.4
+Text Domain: tema-curso
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: ecommerce, custom-logo, elementor, woocommerce, blog
+*/
+
+:root {
+  --tc-bg: #f7f7fb;
+  --tc-text: #1f2937;
+  --tc-primary: #2563eb;
+  --tc-surface: #ffffff;
+  --tc-border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--tc-bg);
+  color: var(--tc-text);
+}
+
+.site-header,
+.site-footer {
+  background: var(--tc-surface);
+  border-bottom: 1px solid var(--tc-border);
+}
+
+.site-footer {
+  border-top: 1px solid var(--tc-border);
+  border-bottom: 0;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.site-title a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-navigation ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.main-navigation a {
+  text-decoration: none;
+  color: var(--tc-text);
+}
+
+.site-content {
+  min-height: 60vh;
+  padding: 2rem 0;
+}
+
+.entry,
+.page-content,
+.woocommerce {
+  background: var(--tc-surface);
+  border: 1px solid var(--tc-border);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.button,
+button,
+input[type='submit'] {
+  background: var(--tc-primary);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+}
